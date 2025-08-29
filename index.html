@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculator</title>
+  <meta name="description" content="A sleek, professional calculator with keyboard support, history, and theme toggle." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="app" data-theme="dark">
+    <header class="topbar">
+      <h1 class="brand" aria-label="Professional Calculator">Calculator</h1>
+      <!-- <div class="actions">
+        <button class="icon-btn" id="copyResult" aria-label="Copy result" title="Copy result">📋</button>
+        <button class="icon-btn" id="clearHistory" aria-label="Clear history" title="Clear history">🧹</button>
+        
+        <!-- Theme toggle removed -->
+      </div> 
+    </header>
+
+    <section class="calc">
+      <div class="display" role="group" aria-label="Calculator display">
+        <div id="expression" class="expression" aria-live="polite"></div>
+        <div id="result" class="result" aria-live="polite">0</div>
+      </div>
+
+      <div class="keys" role="group" aria-label="Calculator keys">
+        <button data-act="clear" class="key danger">AC</button>
+        <button data-act="ce" class="key danger">CE</button>
+        <button data-val="%" class="key op">%</button>
+        <button data-val="/" class="key op">÷</button>
+
+        <button data-val="7" class="key">7</button>
+        <button data-val="8" class="key">8</button>
+        <button data-val="9" class="key">9</button>
+        <button data-val="*" class="key op">×</button>
+
+        <button data-val="4" class="key">4</button>
+        <button data-val="5" class="key">5</button>
+        <button data-val="6" class="key">6</button>
+        <button data-val="-" class="key op">−</button>
+
+        <button data-val="1" class="key">1</button>
+        <button data-val="2" class="key">2</button>
+        <button data-val="3" class="key">3</button>
+        <button data-val="+" class="key op">+</button>
+
+        <button data-act="negate" class="key">±</button>
+        <button data-val="0" class="key zero">0</button>
+        <button data-val="." class="key">.</button>
+        <button data-act="equals" class="key equals">=</button>
+      </div>
+    </section>
+
+    <aside class="history" aria-label="Calculation history">
+      <h2>History</h2>
+      <ul id="historyList" class="history-list" role="list"></ul>
+    </aside>
+  </main>
+
+  <!-- <footer class="footer">
+    <p>Built with HTML, CSS & JS • Keyboard friendly • Accessible</p>
+  </footer> -->
+</body>
+</html>
